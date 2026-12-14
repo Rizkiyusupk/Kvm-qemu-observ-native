@@ -20,7 +20,7 @@
         proto: tcp
     - name: alllow port forwarding for alert manager dashboard to certain port across the cluster
       community.general.ufw:
-        port: 3001 ###m this is my port for grafana dashboard change it if you have your own port
+        port: 9093 ###m this is my port for grafana dashboard change it if you have your own port
         rule: allow
         proto: tcp
 - name: allow port
